@@ -1,10 +1,10 @@
 # Utvecklingsdagbok
 ## 2019-02-07
 ### Vad jag har gjort
-Txt
+Jag har skapat en stub av en index sida med en enkel nav och titel, samt början till en databas. Jag har också förberett lite för registrering och inloggningen med några GET och POST request handlers.
 
 ### Vilka problem jag haft
-Txt
+Inte några än så länge förutom med CSS:n men det är inte direkt relaterat till den här kursen ändå.
 
 ### Vad jag ska göra nästa gång
-Txt
+Fixa registrering, inloggning, utloggning och planera mer vad mer som jag vill ha på bloggen och hur jag ska implementera det.
