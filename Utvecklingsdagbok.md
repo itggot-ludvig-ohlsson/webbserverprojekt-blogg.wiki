@@ -18,3 +18,6 @@ Bara några små buggar som felaktig indexing och stavfel som jag kunde fixa sna
 
 ### Vad jag ska göra nästa gång
 Fortsätta med användarprofilerna och fixa så att man kan skriva inlägg.
+
+## 2019-02-28
+Jag var sjuk.
