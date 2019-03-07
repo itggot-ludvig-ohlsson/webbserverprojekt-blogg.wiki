@@ -21,3 +21,13 @@ Fortsätta med användarprofilerna och fixa så att man kan skriva inlägg.
 
 ## 2019-02-28
 Jag var sjuk.
+
+## 2019-03-07
+### Vad jag har gjort
+Jag har lagt till "About me" till alla profilsidor (som går att ändra & spara). Jag lade också till en lista i sidebar:en av alla användare med länkar till deras profilsidor, och gjorde några små förbättringar.
+
+### Vilka problem jag haft
+Jag fick en hel del errors denna gången men jag fixade dem rätt så snabbt så jag kommer inte ihåg de flesta problemen. Jag kommer ihåg att jag råkade jämföra strings och integers en gång men det fixade jag med .to_i.
+
+### Vad jag ska göra nästa gång
+Fixa så att man kan skriva inlägg.
