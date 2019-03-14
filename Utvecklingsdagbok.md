@@ -31,3 +31,13 @@ Jag fick en hel del errors denna gången men jag fixade dem rätt så snabbt så
 
 ### Vad jag ska göra nästa gång
 Fixa så att man kan skriva inlägg.
+
+## 2019-03-14
+### Vad jag har gjort
+Jag har fixat så att man kan skriva & se inlägg och även så att man kan radera dem.
+
+### Vilka problem jag haft
+Små problem igen som jag inte kommer ihåg. Jag hade också problem denna gången med att försöka fixa en "before" som körs före alla routes p.g.a. att vissa variabler inte vara definierade där, men jag valde att skippa den för nu då det fungerar utan "before" ändå (men blir mindre kod med "before").
+
+### Vad jag ska göra nästa gång
+Vi har inga fler lektioner, men hemma ska jag göra så att man kan redigera inlägg också.
